@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/home-galaxy.png" alt="Abdulqader OS home screen: a procedural Three.js galaxy of registered projects" width="100%"/>
-
 # Abdulqader OS
 
 ### A Local-First, Approval-First Personal AI Organization for Windows 11
@@ -27,7 +25,7 @@
   <img alt="Source" src="https://img.shields.io/badge/source-private-64748b?style=flat-square"/>
 </p>
 
-[The Idea](#the-idea) &nbsp;|&nbsp; [Problems Solved](#four-desktop-ai-problems-solved) &nbsp;|&nbsp; [Capabilities](#platform-capabilities) &nbsp;|&nbsp; [Screens](#interface-walkthrough) &nbsp;|&nbsp; [Architecture](#layered-architecture-and-runtime-pipeline) &nbsp;|&nbsp; [AI Hub](#universal-ai-hub-and-mcp-guardrails) &nbsp;|&nbsp; [Security & Audit](#security-model-and-independent-deep-audit) &nbsp;|&nbsp; [Performance](#measured-windows-performance) &nbsp;|&nbsp; [Roadmap](#roadmap)
+[The Idea](#the-idea) &nbsp;|&nbsp; [Problems Solved](#four-desktop-ai-problems-solved) &nbsp;|&nbsp; [Capabilities](#platform-capabilities) &nbsp;|&nbsp; [Architecture](#layered-architecture-and-runtime-pipeline) &nbsp;|&nbsp; [AI Hub](#universal-ai-hub-and-mcp-guardrails) &nbsp;|&nbsp; [Security & Audit](#security-model-and-independent-deep-audit) &nbsp;|&nbsp; [Performance](#measured-windows-performance) &nbsp;|&nbsp; [Roadmap](#roadmap)
 
 </div>
 
@@ -72,26 +70,6 @@ Most AI tools are stateless chat boxes: you paste context in, copy unverified sn
 | **Local Data Skills** | Embedded Python / `pandas` workflows (group, aggregate, profile, classify, regress) featuring Unicode-safe CSV parsing and strict numeric column validation. |
 | **Keyboard-Native UX** | `Ctrl+K` global command palette and workspace search; `Ctrl+N` instant quick capture for notes, ideas, and tasks. |
 | **Bilingual (EN / AR)** | Native full English and Arabic right-to-left interface with proper bidirectional text alignment across workspace views and knowledge indices. |
-
----
-
-## Interface Walkthrough
-
-<table>
-<tr>
-<td width="50%"><img src="assets/mission-control.png" alt="Mission Control view"/><br/><sub><b>Mission Control.</b> Local deterministic status and evidence-backed recommendations assembled in ~11 ms with zero AI requests.</sub></td>
-<td width="50%"><img src="assets/approval.png" alt="Revision-bound approval review screen"/><br/><sub><b>Review &amp; Approve.</b> Destination endpoint, billing class, saved context, and approved file scopes are inspectable before dispatch.</sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/agent-studio.png" alt="Agent Studio with 18 disabled-by-default specialists"/><br/><sub><b>Agent Studio.</b> Library of 18 domain specialists arriving disabled by default and scoped strictly to a single registered project.</sub></td>
-<td width="50%"><img src="assets/ai-hub.png" alt="Universal AI Hub provider configuration and routing"/><br/><sub><b>Universal AI Hub.</b> CLI runtimes, cloud APIs, loopback Ollama, compatible endpoints, and MCP configured with per-workflow routing.</sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="assets/home-arabic.png" alt="Native Arabic RTL home workspace with procedural Three.js galaxy"/><br/><sub><b>Native Arabic (RTL).</b> First-class right-to-left workspace mirroring without layout glitches.</sub></td>
-</tr>
-</table>
-
-<sub>All screenshots show synthetic workspace profiles and a local counting mock provider (`127.0.0.1`). Zero real repositories or secrets appear in public artifacts.</sub>
 
 ---
 
@@ -202,6 +180,6 @@ This public repository is an **architectural and engineering showcase**. The ful
 
 [GitHub Profile](https://github.com/Abdulqader-Alshihabi) &nbsp;|&nbsp; [Interactive 3D Portfolio](https://abdulqader-alshihabi.github.io/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/abdulqader-alshihabi-859b19260/)
 
-<sub>&copy; 2026 Abdulqader Alshihabi. All rights reserved. Every screenshot renders synthetic workspace fixtures and a local mock provider.</sub>
+<sub>&copy; 2026 Abdulqader Alshihabi. All rights reserved. Visual interface previews are intentionally withheld while the desktop build remains private.</sub>
 
 </div>
